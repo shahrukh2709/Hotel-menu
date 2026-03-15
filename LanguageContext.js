@@ -1,0 +1,7 @@
+// src/context/LanguageContext.js
+import { createContext } from "react";
+
+export const LanguageContext = createContext({
+  language: "mr",
+  toggleLanguage: () => {},
+});
